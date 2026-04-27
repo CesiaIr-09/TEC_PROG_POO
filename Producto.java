@@ -1,11 +1,9 @@
 public class Producto {
     String nombre;
+    double precio;
 
-    public Producto(String nombre) {
+    public Producto(String nombre, double precio) {
         this.nombre = nombre;
-    }
-
-    public void mostrar() {
-        System.out.println("Producto: " + nombre);
+        this.precio = precio;
     }
 }
